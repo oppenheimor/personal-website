@@ -176,6 +176,14 @@
 .prose pre code::after {
   content: none;
 }
+.prose .table-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
 .prose table {
   width: 100%;
   table-layout: auto;
@@ -185,6 +193,10 @@
   font-size: 0.875em;
   line-height: 1.7142857;
 }
+.prose .table-wrapper > table {
+  margin-top: 0;
+  margin-bottom: 0;
+}
 .prose thead {
   /* color: #111827; */
   font-weight: 600;
@@ -193,6 +205,7 @@
 }
 .prose thead th {
   vertical-align: bottom;
+  white-space: nowrap;
   padding-right: 0.5714286em;
   padding-bottom: 0.5714286em;
   padding-left: 0.5714286em;
